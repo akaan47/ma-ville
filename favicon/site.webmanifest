@@ -1,0 +1,27 @@
+{
+	"name": "Si c'était ma ville",
+	"short_name": "Ma ville",
+	"icons":
+	[
+		{
+			"src": "web-app-manifest-192x192.png",
+			"sizes": "192x192",
+			"type": "image/png",
+			"purpose": "any maskable"
+		},
+		{
+			"src": "web-app-manifest-512x512.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "any maskable"
+		}
+	],
+	"theme_color": "#2E3B4D",
+	"background_color": "#2E3B4D",
+	"display": "standalone",
+
+	"description": "Si c'était ma ville",
+	"orientation": "portrait",
+	"start_url": "../",
+	"scope": "../"
+}

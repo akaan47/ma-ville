@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <title>Si c'était ma ville</title>
+  <rect width="1254" height="1254" fill="#2E3B4D"/>
+
+  <!-- bâtiments -->
+  <g fill="#D0D2D6" fill-rule="evenodd">
+    <path d="M335 537 L463 480 L478 480 L478 688 L335 688 Z M383 573 H432 V625 H383 Z"/>
+    <path d="M512 420 L622 360 L732 420 L732 688 L512 688 Z M560 461 H609 V510 H560 Z M638 461 H687 V510 H638 Z"/>
+    <path d="M760 460 H893 V577 H990 V688 H760 Z M806 525 H855 V577 H806 Z"/>
+  </g>
+
+  <!-- grille -->
+  <g fill="#878F9A">
+    <polygon points="285,712 380,712 328,765 232,765"/>
+    <polygon points="408,712 530,712 512,765 377,765"/>
+    <polygon points="560,712 696,712 706,765 549,765"/>
+    <polygon points="726,712 842,712 878,765 743,765"/>
+    <polygon points="878,712 972,712 1027,765 925,765"/>
+    <polygon points="212,785 330,785 272,862 126,862"/>
+    <polygon points="355,785 510,785 488,862 310,862"/>
+    <polygon points="748,785 898,785 946,862 768,862"/>
+    <polygon points="930,785 1048,785 1128,862 990,862"/>
+  </g>
+
+  <!-- ta ville -->
+  <polygon points="537,785 718,785 735,862 522,862" fill="#FFFFFF"/>
+</svg>
