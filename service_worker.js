@@ -2,7 +2,7 @@
 /* Constants                                                                  */
 /******************************************************************************/
 
-const VERSION = "1.0";
+const VERSION = "1.1";
 
 const RESSOURCES = [
 
@@ -20,7 +20,11 @@ const RESSOURCES = [
 	"./favicon/web-app-manifest-192x192.png",
 	"./favicon/web-app-manifest-512x512.png",
 
-	"./js/pwa.js"
+	"./js/pwa.js",
+	
+	"./js/class.js",
+	"./js/script.js",
+
 ];
 
 /******************************************************************************/

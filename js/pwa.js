@@ -9,7 +9,7 @@ const RELOAD_BUTTON = document.getElementById("reload_button");
 /* Listeners                                                                  */
 /******************************************************************************/
 
-//INSTALL_BUTTON.addEventListener("click", installPwa);
+INSTALL_BUTTON.addEventListener("click", installPwa);
 RELOAD_BUTTON.addEventListener("click", reloadPwa);
 
 /******************************************************************************/
@@ -150,14 +150,3 @@ console.debug("reloadPwa()");
 window.location.reload();
 }
 
-/******************************************************************************/
-
-
-
-
-document.addEventListener('DOMContentLoaded', function() {
-  const ELEM = document.querySelector('#modal1');
-  const INSTANCE = M.Modal.init(ELEM);
-
-  INSTANCE.open();
-});

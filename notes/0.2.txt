@@ -1,0 +1,13 @@
+- Création du index.html qui lie les scripts..
+- Retrait de materialize de pwa.js, provoquait des erreurs car inutilisé on va utiliser bootstrap
+- Développement des classes : Début, diagramme de classe présents dans diagrammes/
+-> une seule classe générale est prévue pour le moment, si le temps le permet cette partie sera optimisée 
+
+
+L'idée générale derrière ce projet :
+- avoir un projet maintenable documenté.. donc passer par des classes me paraît une bonne solution.
+
+
+Règles sur l'IA: 
+- L'IA n'est prévue que pour les assets, aucune ligne de code ne lui sera dédiée l'idée est d'avoir
+un projet développée à la main.
