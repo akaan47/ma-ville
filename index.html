@@ -11,6 +11,7 @@
 		
 		<link rel="manifest" href="./favicon/site.webmanifest">
 		<link rel="stylesheet" href="./lib/style/bootstrap.min.css">
+		<link rel="stylesheet" href="./css/style.css">
 
 		<script defer src="./lib/script/papaparse.min.js"></script>
 		<script defer src="./lib/script/chart.umd.min.js"></script>
@@ -20,7 +21,7 @@
 		<script defer type="module" src="./js/class.js"></script>
 		<script defer type="module" src="./js/script.js"></script>
 
-		<title>Si c'était ma ville</title>
+		<title>CityDown</title>
 
 	</head>
 	<body>
@@ -29,7 +30,31 @@
 		<button id="reload_button" disabled>Recharger</button>
 
 		<div id="corp">
-			</div>
+		</div>
 
 	</body>
+
+
+
+	<input type="text" id="ville_search" placeholder="Nom de la ville">
+    <button id="btn_search">Rechercher</button>
+
+
+	<div id="ville" class="tour"></div>
+
+	
+
+	<div id="causes" class="tour selecteur"></div>
+	<div id="statistiques" class="tour"></div>
+
+
+	<div id="grill" class="tour"></div>
+	<div id="bas" class="tour"></div>
+
+
+	<div id="debug"></div>
+</div>
+
+
+
 </html>

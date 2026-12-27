@@ -1,0 +1,19 @@
+Le projet a été renommé en: CityDown
+Un nouveau probleme rencontré, l'API ourworldindata.org renvoie des CSV mais pas tous le temps dans le même format, ce qui rend la traitement difficile. Actuellement je cherche à voir si d'autres API sont dispo, mais je vais probablement dev ma propre API nodejs dans laquelle je vais compiler des données trouvées sur plusieurs sources sinon ça sera compliqué. Et en plus le jour de la soutenance on évite les risques de rate limit, d'indisponiblité de l'API etc.
+La partie graphique a commencé à être debug, dev. Tout fonctionne bien, aucune difficulté rencontré à ce niveau. 
+
+17/12/2026 - Une API a été dev avec nodejs qui retourne en JSON les données demandées. 
+
+On avait un bug : le graph s'affichait en fonction du choix-1 car on avait pas l'event change en asynchrone
+
+26/12/2026 - Le module papaparse.min a été supprimé vu qu'on utilise plus de CSv
+
+26/12/2026 - Le cahier des charges a été mis à jour avec les nouvelles contraintes
+
+26/12/2026 - L'interface de la PWA a été repensée, plus de navbar mais une optimisation de l'espace pour 
+le bouton installer
+
+26/12/2026 - Le digramme de classe a été mis à jour suite au changement de perspective en cours de route
+
+
+V1 du script.js temriné, push;
